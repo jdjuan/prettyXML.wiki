@@ -1,5 +1,8 @@
 #Pretty XML
 
+##Design
+Sass was included in this project in order to allow the back-end developer to easily change the accent colors across the website.
+
 ##Tools
 
 ###Front-End
