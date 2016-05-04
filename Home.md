@@ -19,3 +19,10 @@ Sass was included in this project in order to allow the back-end developer to ea
 2. MySQL 5.7.9
 3. Facade pattern, VO Pattern, DAO Pattern. 
 
+###Others
+1. Sublime Text 3
+2. WampServer
+3. Bower
+4. npm
+5. Composer
+
