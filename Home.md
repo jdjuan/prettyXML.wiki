@@ -1,8 +1,5 @@
 #Pretty XML - Documentation
 
-##Design
-Sass was included in this project in order to allow the back-end developer to easily change the accent colors across the website.
-
 ##Tools
 
 ###Front-End
@@ -18,7 +15,7 @@ Sass was included in this project in order to allow the back-end developer to ea
 ###Back-End
 1. PHP 5.6.16
 2. MySQL 5.7.9
-3. Facade pattern, VO Pattern, DAO Pattern. 
+3. VO Pattern, DAO Pattern. 
 
 ###Others
 1. Sublime Text 3
@@ -27,4 +24,7 @@ Sass was included in this project in order to allow the back-end developer to ea
 3. Bower
 4. npm
 5. Composer
+
+###UI - UX
+Sass was included in this project in order to allow the back-end developer to easily change the accent colors across the website.
 
