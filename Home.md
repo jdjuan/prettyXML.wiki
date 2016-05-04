@@ -1,4 +1,4 @@
-#Pretty XML
+#Pretty XML - Documentation
 
 ##Design
 Sass was included in this project in order to allow the back-end developer to easily change the accent colors across the website.
