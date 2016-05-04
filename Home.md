@@ -23,6 +23,7 @@ Sass was included in this project in order to allow the back-end developer to ea
 ###Others
 1. Sublime Text 3
 2. WampServer
+3. phpMyAdmin
 3. Bower
 4. npm
 5. Composer
