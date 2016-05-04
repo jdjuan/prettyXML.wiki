@@ -7,7 +7,7 @@
 2. CSS3 - Sass - Compass - Bootstrap(Sass port)
 3. JS
 4. jQuery (latest build)
-5. DataTables (jQuery Plugin)
+5. [DataTables](https://datatables.net/) (jQuery Plugin)
 6. [Sweet Alert](http://t4t5.github.io/sweetalert/)
 6. [Include-media](https://github.com/eduardoboucas/include-media) (Responsive Design purposes)
 6. [LOL Colors](http://www.lolcolors.com/) (Color palette for designing purposes)
