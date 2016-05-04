@@ -11,6 +11,7 @@ Sass was included in this project in order to allow the back-end developer to ea
 3. JS
 4. jQuery (latest build)
 5. DataTables (jQuery Plugin)
+6. [Sweet Alert](http://t4t5.github.io/sweetalert/)
 6. [Include-media](https://github.com/eduardoboucas/include-media) (Responsive Design purposes)
 6. [LOL Colors](http://www.lolcolors.com/) (Color palette for designing purposes)
 
