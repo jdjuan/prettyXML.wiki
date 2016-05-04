@@ -9,7 +9,7 @@
 `French books`
 `Book's price over or equal to 100 `
 `Book's price under 100`
-4. Optimized for mobile view
+4. Optimized for mobile display so you never miss any data
 
 ##Tools Used
 
