@@ -1,14 +1,14 @@
 #Pretty XML - Documentation
 
 ##Features
-#### 1. XML upload form for `books.xml`
-#### 2. Query interface with beautiful table with the perks of ordering and filtering
-#### 3. Specific case filters such as:
-* All books
-* Spanish books
-* French books
-* Book's price over or equal to 100 
-* Book's price under 100
+1. XML upload form for `books.xml`
+2. Query interface with beautiful table with the perks of ordering and filtering
+3. Specific case filters such as:
+`* All books`
+`* Spanish books`
+`* French books`
+`* Book's price over or equal to 100 `
+`* Book's price under 100`
 
 ##Tools Used
 
