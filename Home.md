@@ -15,7 +15,7 @@
 ###Back-End
 1. PHP 5.6.16
 2. MySQL 5.7.9
-3. VO Pattern, DAO Pattern. 
+3. DAO Pattern, VO Pattern, Facade Pattern
 
 ###Others
 1. Sublime Text 3
