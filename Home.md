@@ -1,6 +1,16 @@
 #Pretty XML - Documentation
 
-##Tools
+##Features
+1. .XML upload form for `books.xml`
+2. Query interface with beautiful table with the perks of ordering and filtering
+3. Specific case filters such as: 
+3.1 All books
+3.2 Spanish books
+3.3 French books
+3.4 Book's price over or equal to 100
+3.5 Book's price under 100
+
+##Tools Used
 
 ###Front-End
 1. HTML5
@@ -9,8 +19,9 @@
 4. jQuery (latest build)
 5. [DataTables](https://datatables.net/) (jQuery Plugin)
 6. [Sweet Alert](http://t4t5.github.io/sweetalert/)
-6. [Include-media](https://github.com/eduardoboucas/include-media) (Responsive Design purposes)
-6. [LOL Colors](http://www.lolcolors.com/) (Color palette for designing purposes)
+7. [Include-media](https://github.com/eduardoboucas/include-media) (Responsive Design purposes)
+8. [LOL Colors](http://www.lolcolors.com/) (Color palette for designing purposes)
+9. [Web Starter Kit](https://github.com/jdjuan/web-starter-kit)
 
 ###Back-End
 1. PHP 5.6.16
@@ -27,4 +38,3 @@
 
 ###UI - UX
 Sass was included in this project in order to allow the back-end developer to easily change the accent colors across the website.
-
